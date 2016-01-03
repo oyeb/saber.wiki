@@ -1,11 +1,7 @@
 Client Starter Pack check
 =========================
 
-`bot[12].py`, `Quantum.py`, `test`. Invocation:
-```bash
-python bot[12].py < test
-<Ctrl C>
-```
+`bot[12].py` have been upgraded to `bot[34].py` and the 
 
 Game Spec for other bots
 ========================
