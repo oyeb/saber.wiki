@@ -50,4 +50,4 @@ e 2 5 b
 
 *******
 
-I suggest you read a full GameLog [here](files/76733/logs.zip) while you wrap your head around `run_game()`, `[qQ]uantum.py`.
+I suggest you read a full GameLog [here](https://github.com/arrow-/saber/files/76733/logs.zip) while you wrap your head around `run_game()`, `[qQ]uantum.py`.
