@@ -1,6 +1,6 @@
 This depends heavily on the game. *This time* the Game was **multiplayer**, **turn-based**. This means a particular Game might involve 2 to 4 bots.
 
-The workings of the Event Engine are described [below]() and in the [docs]() in detail. Here's the gist:
+The workings of the Event Engine are described on the wiki in detail. Here's the gist:
 
 + Send startup data to all bots-processes. This happens serially.
 + All bots are give `timeout` seconds to send `ready` status. This happens parallely, ie, all bots are simultaneously processing the startup data.
